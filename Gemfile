@@ -11,7 +11,7 @@ gem "sprockets-rails"
 gem 'sqlite3', group: [:development, :test]
 
 group :production do
-  gem 'pg', '~> 1.5'
+  gem 'pg', '~> 1.6'
 end
 
 gem "puma", ">= 5.0"
